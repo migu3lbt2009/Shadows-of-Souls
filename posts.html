@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shadows of Souls - Comunidade</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo-container">
+      <a href="index.html">
+        <img src="img/logo sem fundo.png" alt="Logo Shadows of Souls" class="logo">
+      </a>
+    </div>
+    <div class="menu-toggle" id="mobile-menu">☰</div>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="posts.html">Comunidade</a></li>
+      <li><a href="galeria.html">Galeria</a></li>
+      <li><a href="quem-somos.html">Quem Somos</a></li>
+      <li><a href="contato.html">Contato</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- LAYOUT COM SIDEBAR -->
+  <div class="container">
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="content">
+      <h2>Comunidade</h2>
+      <p>Compartilhe suas ideias, teorias e experiências no mundo de Dark Souls.</p>
+
+      <!-- FORMULÁRIO DE POSTAGEM -->
+      <section class="post-form">
+        <textarea id="postText" placeholder="Escreva algo..."></textarea>
+        <button onclick="addPost()">Publicar</button>
+      </section>
+
+      <!-- LISTA DE POSTS -->
+      <section id="postsContainer" class="posts-container">
+        <!-- Posts aparecerão aqui -->
+      </section>
+    </main>
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+      <!-- Vazia por agora -->
+    </aside>
+  </div> 
+
+  <section class="post-form">
+  <textarea id="postText" placeholder="Escreva algo..."></textarea>
+  <input type="file" id="postImage" accept="image/*">
+  <button onclick="addPost()">Publicar</button>
+</section>
+
+
+  <script src="js/posts.js"></script>
+</body>
+</html>

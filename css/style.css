@@ -1,0 +1,442 @@
+/* =================== RESET =================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Georgia", serif;
+  background-color: #0a0a0a;
+  color: #e0e0e0;
+}
+
+/* =================== NAVBAR =================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #111;
+  flex-wrap: wrap;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  max-width: 150px;
+  height: auto;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+.nav-links a {
+  color: #e0e0e0;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #c9a227;
+}
+
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: #f5f5f5;
+}
+
+/* =================== BANNER =================== */
+.banner {
+  background: url("images/bonfire.jpg") center/cover no-repeat;
+  text-align: center;
+  padding: 80px 20px;
+  color: #fff;
+  text-shadow: 2px 2px 6px #000;
+}
+
+.banner h2 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.banner p {
+  font-size: 1.2em;
+}
+
+/* =================== LAYOUT PRINCIPAL =================== */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.content {
+  flex: 3;
+  padding: 20px;
+}
+
+.sidebar {
+  flex: 1;
+  background: rgba(20, 20, 20, 0.8);
+  border-left: 2px solid #444;
+  padding: 20px;
+  min-height: 100vh;
+  color: #aaa;
+}
+
+/* =================== FORMULÁRIOS =================== */
+form input,
+form textarea,
+form button {
+  width: 100%;
+  padding: 8px;
+  margin: 5px 0;
+  border: 1px solid #444;
+  border-radius: 5px;
+  background: #1a1a1a;
+  color: #eee;
+}
+
+form button {
+  background: #c9a227;
+  color: #111;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #e0b94d;
+}
+
+/* =================== POSTS =================== */
+.post {
+  background: #1a1a1a;
+  border: 1px solid #444;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+.post p {
+  color: #ddd;
+}
+
+.post-meta {
+  display: block;
+  margin-top: 5px;
+  font-size: 0.8em;
+  color: #999;
+}
+
+.post-image {
+  max-width: 100%;
+  margin-top: 10px;
+  border-radius: 5px;
+  border: 1px solid #444;
+}
+
+/* Formulário de postagem */
+.post-form {
+  margin-bottom: 20px;
+}
+
+.post-form textarea {
+  width: 100%;
+  height: 100px;
+  padding: 10px;
+  background: #111;
+  color: #eee;
+  border: 1px solid #444;
+  border-radius: 5px;
+  resize: none;
+}
+
+.post-form button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background: #b33;
+  border: none;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.post-form button:hover {
+  background: #d44;
+}
+
+/* =================== DESTAQUES =================== */
+.cards {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.card {
+  flex: 1;
+  background: #222;
+  padding: 15px;
+  border: 1px solid #444;
+  border-radius: 8px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background: #333;
+  border-color: #c9a227;
+}
+
+/* =================== BOTÕES =================== */
+.btn {
+  background: #c9a227;
+  color: #111;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #e0b94d;
+}
+
+/* =================== FOOTER =================== */
+footer {
+  background: #111;
+  text-align: center;
+  padding: 20px;
+  margin-top: 20px;
+  border-top: 2px solid #444;
+}
+
+/* =================== COOKIE BANNER =================== */
+.cookie-banner,
+.cookies-popup {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #222;
+  padding: 15px;
+  border: 1px solid #444;
+  border-radius: 8px;
+  color: #fff;
+  display: none;
+}
+
+.cookie-banner button,
+.cookies-popup button {
+  background: #c9a227;
+  border: none;
+  padding: 8px 15px;
+  color: #111;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+/* =================== BOAS-VINDAS =================== */
+.welcome {
+  margin-bottom: 30px;
+}
+
+.welcome h2 {
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+.welcome p {
+  font-size: 1.1em;
+  line-height: 1.5em;
+  color: #ccc;
+}
+
+/* =================== COMUNIDADE =================== */
+.comunidade {
+  margin-top: 30px;
+}
+
+.comunidade h2 {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+.comunidade p {
+  margin-bottom: 10px;
+  color: #ccc;
+}
+
+/* =================== RESPONSIVO =================== */
+@media screen and (max-width: 768px) {
+
+  /* Navbar mobile */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    background-color: #111;
+    position: absolute;
+    top: 110px;
+    left: 0;
+    z-index: 100;
+    padding-bottom: 10px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links li {
+    padding: 15px 0;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  /* Layout principal adaptável */
+  .container {
+    display: flex;
+    max-width: 1200px;
+    width: 100%;
+    width: 100%;
+  }
+
+  .content{
+    width: 80%;
+  }
+
+  .sidebar {
+    width: 20%;
+    margin: 0;
+  }
+
+  .cards {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  /* Banner adaptável */
+  .banner {
+    padding: 40px 20px;
+  }
+
+  .banner h2 {
+    font-size: 1.8rem;
+  }
+
+  .banner p {
+    font-size: 1rem;
+  }
+}
+.banner {
+  position: relative;
+  text-align: center;
+  color: #fff;
+}
+
+.banner-img {
+  width: 100%;
+  max-height: 400px;
+  object-fit: cover;
+  display: block;
+}
+
+.banner-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  line-height: 1.5;   /* separa linhas */
+}
+
+.banner-text h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px; /* espaço entre título e parágrafo */
+  text-shadow: 2px 2px 6px #000;
+}
+
+.banner-text p {
+  font-size: 1.5em;
+  margin-top: 0;
+  text-shadow: 2px 2px 6px #000;
+}
+
+/* Mobile */
+@media screen and (max-width: 768px) {
+  .banner-img {
+    max-height: 250px;
+  }
+  .banner-text h2 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+  }
+  .banner-text p {
+    font-size: 1.2em;
+  }
+}
+.sobre-nos {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 50px; /* espaço entre as colunas */
+  padding: 40px;
+  color: #e0e0e0;
+}
+
+.quem-somos, .objetivo {
+  flex: 1; /* cada coluna ocupa metade do espaço */
+}
+
+h2 {
+  color: #f5c542;
+  margin-bottom: 20px;
+}
+
+ul {
+  list-style: disc;
+  padding-left: 20px;
+}
+
+p {
+  line-height: 1.6;
+}
+.banner-container {
+    position: relative; /* Isso é essencial para posicionar os textos */
+    text-align: center; /* Centraliza o texto */
+    color: white; /* Cor do texto */
+}
+
+.text-overlay {
+    position: absolute; /* Posiciona o texto em cima da imagem */
+    top: 50%; /* Move o texto para o meio verticalmente */
+    left: 50%; /* Move o texto para o meio horizontalmente */
+    transform: translate(-50%, -50%); /* Ajusta o texto perfeitamente no centro */
+    width: 100%; /* Garante que o texto ocupe toda a largura */
+}
+
+.text-overlay h1 {
+    font-size: 3em;
+    color: #ffc107; /* Cor amarela para o título */
+}
+
+.text-overlay .fogueiras, .text-overlay .comunidade {
+    font-size: 1.5em;
+    margin: 0;
+}
